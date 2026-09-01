@@ -1,0 +1,4 @@
+name: decision-workbench
+version: 0.1.0
+spec_dir: openspec/specs
+change_dir: openspec/changes
